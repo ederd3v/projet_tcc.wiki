@@ -1,0 +1,11 @@
+**Bebidas Maruim**
+- [[Início|Home]]
+- [[Arquitetura (C4)|Arquitetura-C4]]
+- [[Requisitos e casos de uso|Requisitos-e-casos-de-uso]]
+- [[Modelo de dados|Modelo-de-dados]]
+- [[Fluxos de negócio|Fluxos-de-negocio]]
+- [[Testes e qualidade|Testes-e-qualidade]]
+- [[CI/CD e deploy|CI-CD-e-deploy]]
+- [[Monitoramento|Monitoramento]]
+- [[Rodar localmente|Rodar-localmente]]
+- [[Decisões e divergências|Decisoes-e-divergencias]]
